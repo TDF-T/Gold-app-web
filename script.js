@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // its tagPrefix ('' = newest release of the repo, whatever it is tagged).
     const APPS = [
         {
-            name: 'Gold App',
+            name: 'TDF Diamonds & Gold',
             repo: 'TDF-Daimonds-Tech/Gold-app-releases',
             tagPrefix: '',
             ids: {
